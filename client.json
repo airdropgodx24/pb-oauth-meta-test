@@ -1,0 +1,15 @@
+{
+ "client_id": "https://raw.githubusercontent.com/airdropgodx24/pb-oauth-meta-test/main/client.json",
+ "redirect_uris": [
+  "https://example.com/cb"
+ ],
+ "client_name": "Phase2 metadata-doc test",
+ "grant_types": [
+  "authorization_code"
+ ],
+ "response_types": [
+  "code"
+ ],
+ "token_endpoint_auth_method": "none",
+ "scope": "api"
+}
